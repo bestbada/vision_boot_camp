@@ -17,6 +17,12 @@ OpenCV 이미지 전처리에서 시작해, YOLOv8n으로 **토마토 숙성도 
 
 > 각 수치는 테스트셋 1회 학습 결과입니다. 세부 내용과 한계는 각 주차 README에 정리했습니다.
 
+### Streamlit 데모 앱 (week4)
+
+이미지를 올리면 숙성도 탐지 결과, pseudo-depth map, 3D 포인트 클라우드, 클래스별 탐지 개수를 보여줍니다.
+
+<img src="week4/docs/streamlit_demo.jpg" width="600" alt="Streamlit 앱 화면: 토마토 탐지 결과, depth map, 3D 포인트 클라우드">
+
 ## 📂 주차별 과제
 
 | 주차 | 주제 | 핵심 내용 |

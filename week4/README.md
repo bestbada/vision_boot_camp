@@ -75,6 +75,12 @@ DEFAULT_CONF = 0.5
 
 **한계**: 이 방식은 실제 깊이 센서 값이 아니라 밝기 기반 근사치이며, 토마토 표면의 하이라이트(반사광)와 그림자를 각각 "높음"/"낮음"으로 잘못 해석해 실제 토마토의 둥근 3D 형태를 정확히 복원하지는 못함. 
 
+## 데모 화면
+
+`streamlit run app.py` 실행 후 토마토 이미지를 올린 화면입니다.
+
+<img src="docs/streamlit_demo.jpg" width="600" alt="Streamlit 앱 화면">
+
 ## 실행 방법
 
 ```bash
